@@ -34,7 +34,7 @@ A full-stack Library Management System built with **Node.js**, **Express**, **SQ
 git clone https://github.com/hajrshhat46-web/Library_System.git
 cd Library_System
 npm install
-npm start
+npm start```
 ## 📸 Screenshots
 
 ![Dashboard](Screenshot%202026-12-23%20034620.png)
