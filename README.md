@@ -35,3 +35,9 @@ git clone https://github.com/hajrshhat46-web/Library_System.git
 cd Library_System
 npm install
 npm start
+## 📸 Screenshots
+
+![Dashboard](Screenshot%202026-12-23%20034620.png)
+![Books](Screenshot%202026-12-23%20034704.png)
+![Book Copies](Screenshot%202026-12-23%20034731.png)
+![History](Screenshot%202026-12-23%20034756.png)
